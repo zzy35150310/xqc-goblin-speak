@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "xqc-goblin-speak",
+  "description": "把对话语言切换成 XQC 式哥布林语：怪叫、拉长音、迷因口头禅，说一句口令开启，说退出恢复正常。",
+  "extensions": {
+    "com.doubao": {
+      "displayName": {
+        "zh": "XQC哥布林语"
+      },
+      "displayDescription": {
+        "zh": "一键让对话说出 XQC 同款哥布林语：GRAAAAH 怪叫、NAURRRR 拉长音、JUIIICE 口头禅。说“开启哥布林语”切换，说“退出哥布林语”恢复正常，写代码、查资料照样准确。"
+      },
+      "icon": "./com.doubao/assets/icon.jpg"
+    }
+  }
+}
